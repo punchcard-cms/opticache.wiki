@@ -1,4 +1,4 @@
-[![Issue Label Style Guide](https://github.com/punchcard-cms/opticache/wiki/labels.png?8f1ad811-96a1-4e2f-8ad1-64a880815d99)](https://github.com/punchcard-cms/opticache/wiki/labels.png)
+[![Issue Label Style Guide](https://github.com/punchcard-cms/opticache/wiki/labels.png?3e4df1d6-da82-4a02-91f7-c1b9668ce9f5)](https://github.com/punchcard-cms/opticache/wiki/labels.png)
 
 In order to improve organization and tracking of issues, the following labels should be used as described.
 
